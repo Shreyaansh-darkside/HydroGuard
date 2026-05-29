@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "HydroGuard",
+    "slug": "hydroguard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#0a0f1e"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.hydroguard",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "HydroGuard needs your location to detect your current speed.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "HydroGuard needs background location to alert you about hydroplaning risk while driving."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#0a0f1e"
+      },
+      "package": "com.yourname.hydroguard",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "HydroGuard needs location to track your speed and send hydroplaning alerts."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#0a0f1e"
+        }
+      ]
+    ]
+  }
+}
