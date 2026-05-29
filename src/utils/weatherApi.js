@@ -4,7 +4,7 @@
 // ⚠️  IMPORTANT: Replace this with your own free API key from https://openweathermap.org/api
 // Sign up free → go to "API keys" tab → copy your key → paste below
 // NOTE: This is the ONLY place you need to set your key — routeApi.js reuses it.
-export const API_KEY = 'd3ddde63440d20cb2bd8aac68efd518c';
+export const API_KEY = 'YOUR OPENWEATHERAPIKEY';
 
 const BASE_URL = 'https://api.openweathermap.org/data/2.5';
 
